@@ -102,7 +102,7 @@ export default function HomePage() {
       <section className="closing-cta section-pad">
         <div className="container closing-inner">
           <div className="eyebrow eyebrow-dark">HAVE A PROJECT IN MIND?</div>
-          <h2>Let's build something<br /><em>worth standing behind.</em></h2>
+          <h2>Let&apos;s build something<br /><em>worth standing behind.</em></h2>
           <Link href="/contact" className="button button-dark">Start a conversation <ArrowUpRight size={17} /></Link>
         </div>
       </section>
